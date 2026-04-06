@@ -68,7 +68,7 @@
 
 1. Clone or download this repository.
    ```bash
-   git clone https://github.com/a2zsystems/ai-debug-info.git
+   git clone https://github.com/nextgendigital/ai-debug-info.git
    ```
 2. Upload the `ai-debug-info` folder to `/wp-content/plugins/`.
 3. Activate the plugin from **Plugins → Installed Plugins**.
@@ -145,4 +145,4 @@ Distributed under the **GPL-2.0-or-later** license. See [LICENSE](LICENSE) for m
 
 ---
 
-_Built by [A2Z Systems](https://github.com/a2zsystems)_
+_Built by [NextGen Digital](https://nextgendigital.uk/)_

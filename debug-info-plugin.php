@@ -2,12 +2,13 @@
 
 /**
  * Plugin Name:       AI Debug Info
- * Plugin URI:        https://github.com/a2zsystems/ai-debug-info
+ * Plugin URI:        https://github.com/waqasxh/debug_info_plugin
  * Description:       Comprehensive system & WordPress information panel for AI-assisted diagnostics, troubleshooting, and code assistance.
  * Version:           1.0.0
  * Requires at least: 5.6
  * Requires PHP:      7.4
- * Author:            A2Z Systems
+ * Author:            NextGen Digital
+ * Author URI:        https://nextgendigital.uk/
  * License:           GPL-2.0-or-later
  * Text Domain:       ai-debug-info
  */
